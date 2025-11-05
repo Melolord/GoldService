@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация | Gold Service</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #fdfdf6, #e8e8e8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .auth-box {
+      background: #fff;
+      padding: 3rem 3.5rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+
+    .auth-box h2 {
+      margin-bottom: 1.5rem;
+      color: #333;
+    }
+
+    .auth-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .auth-form input {
+      width: 100%;
+      padding: 1rem;
+      font-size: 1rem;
+      border-radius: 10px;
+      border: 2px solid #ddd;
+      outline: none;
+      transition: border 0.3s ease;
+    }
+
+    .auth-form input:focus {
+      border-color: #d4a017;
+    }
+
+    .auth-btn {
+      background: linear-gradient(135deg, #ffd700, #d4a017);
+      color: #fff;
+      border: none;
+      border-radius: 40px;
+      padding: 1rem;
+      font-size: 1.2rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+
+    .auth-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(212,160,23,0.4);
+    }
+
+    .auth-links {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .auth-links a {
+      color: #d4a017;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .auth-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="auth-box">
+    <h2>Регистрация</h2>
+
+    <form id="registerForm" action="https://formspree.io/f/xblpvvgv" method="POST" class="auth-form">
+      <input type="text" name="fullname" placeholder="Ваше имя" required>
+      <input type="email" name="email" placeholder="E-mail" required>
+      <input type="password" name="password" placeholder="Пароль" required>
+      <button type="submit" class="auth-btn">Создать аккаунт</button>
+      <p id="registerStatus"></p>
+    </form>
+
+    <div class="auth-links">
+      <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+      <p><a href="Gold service.html">Назад на сайт</a></p>
+    </div>
+  </div>
+
+  <script>
+    const registerForm = document.getElementById('registerForm');
+    const registerStatus = document.getElementById('registerStatus');
+
+    registerForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      registerStatus.textContent = '⏳ Отправка...';
+      const formData = new FormData(registerForm);
+
+      try {
+        const response = await fetch(registerForm.action, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+          registerStatus.textContent = '✅ Регистрация выполнена (данные отправлены на почту)';
+          registerStatus.style.color = '#2ecc71';
+          registerForm.reset();
+        } else {
+          registerStatus.textContent = '❌ Ошибка. Попробуйте позже.';
+          registerStatus.style.color = '#e74c3c';
+        }
+      } catch (error) {
+        registerStatus.textContent = '⚠️ Сетевая ошибка.';
+        registerStatus.style.color = '#e74c3c';
+      }
+    });
+  </script>
+</body>
+</html>

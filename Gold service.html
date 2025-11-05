@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Service Logistic</title>
+    <link rel="stylesheet" href="CSS/style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="JS/burger.js"></script>
+    <script src="JS/Up.js"></script>
+</head>
+<button id="scrollTopBtn" class="scroll-top-btn" title="Наверх">↑</button>
+<body>
+
+    <header class="header">
+    <nav class="navbar">
+        <!-- ЛОГОТИП СЛЕВА -->
+        <div class="logo">
+            <img src="Image/logo.png.png" alt="Gold Service Logistic" class="logo-img">
+        </div>
+        <nav class="navbar">
+  <button type="button" class="burger-btn">
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+      <span class="burger-line"></span>
+    </button>
+        <!-- МЕНЮ ПО ЦЕНТРУ -->
+        <ul class="nav-menu">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#partners">Партнеры</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+
+        <!-- ЛИЧНЫЙ КАБИНЕТ СПРАВА -->
+        <div class="user-cabinet">
+            <a href="#" class="cabinet-link">
+                <span class="cabinet-text">Личный кабинет</span>
+                <img src="Image/Icon/user-icon.png.svg" alt="Кабинет" class="cabinet-icon">
+            </a>
+            <!-- DROPDOWN (теперь вылезет за шапку) -->
+            <div class="dropdown-menu">
+    <a href="login.html" class="dropdown-item">Войти</a>
+    <a href="register.html" class="dropdown-item">Регистрация</a>
+</div>
+        </div>
+    </nav>
+</header>
+
+
+    <!-- HERO-БАННЕР -->
+    <section id="home" class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">
+            Gold Service –<br>
+            <span class="hero-subtitle">провайдер комплексных<br>логистических услуг</span>
+        </h1>
+        <a href="#contact" class="cta-button">Оставить заявку</a>
+    </div>
+</section>
+
+    <!-- УСЛУГИ (карточки) -->
+     <section id="services" class="services">
+    <div class="container">
+        <h2>Наши преимущества</h2>
+        <div class="advantages-grid">
+            <!-- КАРТОЧКА 1 -->
+            <div class="advantage-card">
+                <div class="icon-circle">
+                    <img src="Image/Icon/BOX1.png.png" alt="Хранение" class="advantage-icon">
+                </div>
+                <h3 class="card-title">
+                    Полный комплекс услуг по</br>хранению товаров и грузов
+                </h3>
+            </div>
+
+            <!-- КАРТОЧКА 2 -->
+            <div class="advantage-card">
+                <div class="icon-circle">
+                    <img src="Image/Icon/calculate1.png.png" alt="Без переплат" class="advantage-icon">
+                </div>
+                <h3 class="card-title">
+                    Без скрытых платежей<br>и переплат</h3>
+            </div>
+
+            <!-- КАРТОЧКА 3 -->
+            <div class="advantage-card">
+                <div class="icon-circle">
+                    <img src="Image/Icon/newspaper1.png.png" alt="Отчёты" class="advantage-icon">
+                </div>
+                <h3 class="card-title">
+                    Отчеты о движении</br>остатках, сроках годности<h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- О КОМПАНИИ — ВТОРОЙ HERO -->
+<section id="about" class="about-hero">
+    <div class="about-content">
+        <div class="about-text">
+            <h2>О компании</h2>
+            <p>
+                Один из ключевых моментов, выгодно<br>
+                отличающих Gold Service от других компаний,<br>
+                работающих в этом сегменте рынка, – это<br>
+                оказание полного комплекса логистических<br>
+                услуг. Для каждого клиента разрабатывается<br>
+                индивидуальный продукт – комплекс услуг,<br>
+                прописанный с учетом требований клиента.
+            </p>
+    </div>
+</section>
+
+<!-- УСЛУГИ — 6 КАРТОЧЕК -->
+<section id="services-list" class="services-list">
+    <div class="container">
+        <h2>Наши услуги</h2>
+        <div class="services-grid">
+
+            <!-- 1. Складская логистика -->
+            <div class="service-card">
+                <h3>Складская логистика</h3>
+                <p>Оптимизация складских процессов. Логистика и управление складом, где комплектация грузов проходит в соответствии с принципом "пикинга". Разгрузочно-погрузочные работы.</p>
+            </div>
+
+            <!-- 2. Ответственное хранение -->
+            <div class="service-card">
+                <h3>Ответственное хранение</h3>
+                <p>Специальная зона хранения для каждого клиента. Стеллажное, напольное или мелкоячеистое хранение и система адресного хранения.</p>
+            </div>
+
+            <!-- 3. Складской аутсорсинг -->
+            <div class="service-card">
+                <h3>Складской аутсорсинг</h3>
+                <p>Передача управления складом. Полный спектр услуг по внешнему управлению складом, оптимизация процессов, обслуживание техники, обучение персонала, установка системы управления складом, управление запасами.</p>
+            </div>
+
+            <!-- 4. Ко-пакинг -->
+            <div class="service-card">
+                <h3>Ко-пакинг</h3>
+                <p>Специализированная упаковка продукции с согласованным типом упаковки, которую подбираем под задачу клиента. Предоставляем защиту продукции от механических повреждений и красивый маркетинговый вид продукта.</p>
+            </div>
+
+            <!-- 5. Кросс-Докинг -->
+            <div class="service-card">
+                <h3>Кросс-Докинг</h3>
+                <p>Прямая поставка грузов между грузоотправителем и получателем, которая минует складские помещения, без размещения в зоне долговременного хранения.</p>
+            </div>
+
+            <!-- 6. Транспортные услуги -->
+            <div class="service-card">
+                <h3>Транспортные услуги</h3>
+                <p>Осуществление транспортных грузоперевозок, внутреннее и международное сообщение. Оформление документации, погрузка/разгрузка.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WMS — ТРЕТИЙ HERO -->
+<section id="wms" class="wms-hero">
+    <div class="hero-content">
+        <div class="wms-text">
+            <h2>WMS - собственная система управления складом</h2>
+            <ul class="wms-list">
+                <li>Современная платформа</li>
+                <li>IT поддержка</li>
+                <li>Прозрачный учёт</li>
+                <li>Интеграция с базой клиента</li>
+                <li>Онлайн обмен данными</li>
+                <li>Контроль KPI показателей</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- НАШИ КЛИЕНТЫ — 16 ЛОГОТИПОВ -->
+<section id="partners" class="clients">
+    <div class="container">
+        <h2>Наши клиенты</h2>
+        <div class="clients-grid">
+            <!-- 18 ЛОГОТИПОВ -->
+            <div class="client-logo"><img src="Image/partners/1.png" alt="Клиент 1"></div>
+            <div class="client-logo"><img src="Image/partners/2.png" alt="Клиент 2"></div>
+            <div class="client-logo"><img src="Image/partners/3.png" alt="Клиент 3"></div>
+            <div class="client-logo"><img src="Image/partners/4.png" alt="Клиент 4"></div>
+            <div class="client-logo"><img src="Image/partners/5.png" alt="Клиент 5"></div>
+            <div class="client-logo"><img src="Image/partners/6.png" alt="Клиент 6"></div>
+            <div class="client-logo"><img src="Image/partners/7.png" alt="Клиент 7"></div>
+            <div class="client-logo"><img src="Image/partners/8.png" alt="Клиент 8"></div>
+            <div class="client-logo"><img src="Image/partners/9.jpeg" alt="Клиент 9"></div>
+            <div class="client-logo"><img src="Image/partners/10.png" alt="Клиент 10"></div>
+            <div class="client-logo"><img src="Image/partners/11.png" alt="Клиент 11"></div>
+            <div class="client-logo"><img src="Image/partners/12.png" alt="Клиент 12"></div>
+            <div class="client-logo"><img src="Image/partners/13.png" alt="Клиент 13"></div>
+            <div class="client-logo"><img src="Image/partners/14.png" alt="Клиент 14"></div>
+            <div class="client-logo"><img src="Image/partners/15.png" alt="Клиент 15"></div>
+            <div class="client-logo"><img src="Image/partners/16.png" alt="Клиент 16"></div>
+            <div class="client-logo"><img src="Image/partners/17.png" alt="Клиент 17"></div>
+            <div class="client-logo"><img src="Image/partners/18.png" alt="Клиент 18"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ПОЧЕМУ ВЫБИРАЮТ НАС — ЧЕТВЁРТЫЙ HERO -->
+<section id="why-us" class="why-hero">
+    <div class="hero-content">
+        <div class="why-text">
+            <h2>Почему выбирают нас?</h2>
+            <ul class="why-list">
+                <li>Гарантированно высокое качество услуг</li>
+                <li>Гибкая и открытая тарифная политика</li>
+                <li>Индивидуальный подход к каждому клиенту</li>
+                <li>Многолетний и богатый опыт работы компании</li>
+                <li>Репутация стабильного и надежного логистического оператора</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+   <!-- ФОРМА СВЯЗИ — РАБОТАЕТ, КРАСИВО, АДАПТИВНО -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Свяжитесь с нами</h2>
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+      <div class="form-group">
+        <input type="text" id="name" name="name" required>
+        <label for="name">Ваше имя</label>
+        <span class="error"></span>
+      </div>
+
+      <div class="form-group">
+        <input type="tel" id="phone" name="phone" required>
+        <label for="phone">Телефон</label>
+        <span class="error"></span>
+      </div>
+
+      <div class="form-group">
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <label for="message">Комментарий</label>
+        <span class="error"></span>
+      </div>
+
+      <button type="submit" class="submit-btn">Отправить</button>
+      <p id="form-status" style="text-align:center;margin-top:1rem;font-weight:600;"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ПОЛНОЭКРАННАЯ КАРТИНКА ПЕРЕД КОНТАКТАМИ -->
+<section id="fullscreen-image" class="fullscreen-section">
+    <img src="Background/Hero5-bg.png" alt="Gold Service Logistics" class="fullscreen-img">
+</section>
+
+   <!-- КОНТАКТЫ — ТВОИ ИКОНКИ + ССЫЛКИ -->
+<section id="contacts" class="contacts-section">
+    <div class="container">
+        <h2>Контакты</h2>
+        <div class="contact-info">
+            <p class="phone">
+                <a href="tel:+77019713222">+7 701 971 32 22</a>
+            </p>
+            <p class="email">
+                <a href="mailto:logisticgoldservice@gmail.com">logisticgoldservice@gmail.com</a>
+            </p>
+        </div>
+        <div class="social-buttons">
+            <!-- WHATSAPP -->
+            <a href="https://wa.me/77019713222" target="_blank" class="social-btn whatsapp" aria-label="WhatsApp">
+                <img src="Image/Icon/whatsapp.png" alt="WhatsApp" class="social-icon">
+            </a>
+            <!-- INSTAGRAM -->
+            <a href="https://www.instagram.com/gold_service_logistics" target="_blank" class="social-btn instagram" aria-label="Instagram">
+                <img src="Image/Icon/instagram.png" alt="Instagram" class="social-icon">
+            </a>
+        </div>
+    </div>
+</section>
